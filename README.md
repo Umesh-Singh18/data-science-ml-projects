@@ -1,4 +1,4 @@
-# ml-projects-portfolio
+# data-science-ml-projects
 12 Machine Learning Projects | Beginner to Expert | End-to-End Jupyter Notebooks, EDA, Model Building, Evaluation &amp; Deployment
 
 # 🧠 ML Projects Portfolio – Beginner to Expert
